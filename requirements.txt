@@ -1,0 +1,38 @@
+# =============================================================================
+# Global Inflation Transmission via Cross-Border E-Commerce
+# Python dependencies (free / open-source only)
+# =============================================================================
+
+# --- Core data & numerics ---
+numpy>=1.24.0,<2.0.0
+pandas>=2.0.0,<3.0.0
+scipy>=1.11.0,<2.0.0
+
+# --- Statistical inference & econometrics ---
+statsmodels>=0.14.0,<1.0.0
+
+# --- Machine learning ---
+scikit-learn>=1.3.0,<2.0.0
+lightgbm>=4.0.0,<5.0.0
+xgboost>=2.0.0,<3.0.0
+
+# --- Deep learning & time-series forecasting (LSTM, TFT, N-BEATS) ---
+torch>=2.0.0,<3.0.0
+darts>=0.29.0,<1.0.0
+
+# --- Time-series alignment ---
+fastdtw>=0.3.4,<1.0.0
+
+# --- Data acquisition ---
+yfinance>=0.2.36,<1.0.0
+requests>=2.31.0,<3.0.0
+beautifulsoup4>=4.12.0,<5.0.0
+dbnomics>=1.0.0,<2.0.0
+
+# --- Dashboard & visualization ---
+streamlit>=1.32.0,<2.0.0
+plotly>=5.18.0,<6.0.0
+
+# --- Utilities ---
+python-dateutil>=2.8.0,<3.0.0
+pyarrow>=14.0.0,<16.0.0
